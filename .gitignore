@@ -1,0 +1,8 @@
+node_modules/
+coverage/
+.nyc_output/
+.c8_output/
+allure-results/
+allure-report/
+allure-report-v3-backup/
+reports/
